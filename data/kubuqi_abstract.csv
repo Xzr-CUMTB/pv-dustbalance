@@ -1,0 +1,10 @@
+position,treatment,full_treatment,eta,source_anchor,doi
+front,YD1,wheat straw mulch and transplanted Leymus chinensis,,abstract design; numeric front response unavailable,10.16843/j.sswc.2026342
+front,YD2,transplanted Leymus chinensis,,abstract design; numeric front response unavailable,10.16843/j.sswc.2026342
+front,YD3,wheat straw mulch and broadcast Leymus chinensis,,abstract design; numeric front response unavailable,10.16843/j.sswc.2026342
+middle,YD1,wheat straw mulch and transplanted Leymus chinensis,0.8621,published abstract CN/EN sand-fixing efficiency middle,10.16843/j.sswc.2026342
+middle,YD2,transplanted Leymus chinensis,,unreported abstract arm,10.16843/j.sswc.2026342
+middle,YD3,wheat straw mulch and broadcast Leymus chinensis,,unreported abstract arm,10.16843/j.sswc.2026342
+interior,YD1,wheat straw mulch and transplanted Leymus chinensis,0.9666,published abstract CN/EN sand-fixing efficiency interior,10.16843/j.sswc.2026342
+interior,YD2,transplanted Leymus chinensis,,unreported abstract arm,10.16843/j.sswc.2026342
+interior,YD3,wheat straw mulch and broadcast Leymus chinensis,0.9653,published abstract CN/EN sand-fixing efficiency interior,10.16843/j.sswc.2026342

@@ -1,0 +1,3 @@
+case_id,treatment,endpoint_id,residual,lower,upper
+Wang2020_checkerboard|wind8,wheat_straw_checkerboard,E1,0.008,0.008,0.008
+Wang2020_checkerboard|wind8,rock_checkerboard,E1,0.022,0.022,0.022
